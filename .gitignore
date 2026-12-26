@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+trials.csv
+residuals.csv
