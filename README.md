@@ -1,6 +1,8 @@
 # PropBench
 ### Comparing two 10 × 4.7 inch propellers under matched loading
 
+## Run the demo\n\n[Open the notebook in Colab](https://colab.research.google.com/github/Rayanehakim/propbench/blob/main/PropBench.ipynb) or [preview the notebook here](PropBench.ipynb). Run all cells at **4 N**, change `target_N` to **6**, then rerun. Compare the power difference with the interpolation errors before choosing a propeller.
+
 **Rayane Hakim · Aerospace engineering student portfolio · December 2026**
 
 Would you choose a propeller by comparing thrust at the same rpm? That comparison gives the motor two different jobs. PropBench changes the constraint to the same required force and calculates how much power each shaft needs.
