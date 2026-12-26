@@ -1,7 +1,15 @@
 # PropBench
 ### Comparing two 10 × 4.7 inch propellers under matched loading
 
-## Run the demo
+## [Open the interactive 3D lab](https://propbench.savoryfeast9.chatgpt.site)
+
+Rotate both propellers, inspect a blade section, compare operating points and solve five practice problems. No Python installation required.
+
+**CAD practice** · [APC STEP](https://propbench.savoryfeast9.chatgpt.site/APC.step) · [GWS STEP](https://propbench.savoryfeast9.chatgpt.site/GWS.step) · [Rebuild the models](web/README.md)
+
+The solids approximate the blade sections and hub. Use them for CAD exercises only. All performance curves come from published runs, independently of the 3D geometry.
+
+## Run the Python demo
 
 [Open the notebook in Colab](https://colab.research.google.com/github/Rayanehakim/propbench/blob/main/PropBench.ipynb) or [preview the notebook here](PropBench.ipynb). Run all cells at **4 N**, change `target_N` to **6**, then rerun. Compare the power difference with the interpolation errors before choosing a propeller.
 
