@@ -1,11 +1,11 @@
 # PropBench
 ### Comparing two 10 × 4.7 inch propellers under matched loading
 
-## [Open the interactive 3D lab](https://raw.githack.com/Rayanehakim/propbench/gh-pages/index.html)
+## [Open the interactive 3D lab](https://rayanehakim.github.io/propbench/)
 
 Rotate both propellers, inspect a blade section, compare operating points and solve five practice problems. No Python installation required.
 
-**CAD practice** · [APC STEP](https://raw.githack.com/Rayanehakim/propbench/gh-pages/APC.step) · [GWS STEP](https://raw.githack.com/Rayanehakim/propbench/gh-pages/GWS.step) · [Rebuild the models](web/README.md)
+**CAD practice** · [APC STEP](https://rayanehakim.github.io/propbench/APC.step) · [GWS STEP](https://rayanehakim.github.io/propbench/GWS.step) · [Rebuild the models](web/README.md)
 
 The solids approximate the blade sections and hub. Use them for CAD exercises only. All performance curves come from published runs, independently of the 3D geometry.
 
