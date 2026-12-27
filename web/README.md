@@ -1,6 +1,6 @@
 # PropBench browser lab
 
-[Live lab](https://raw.githack.com/Rayanehakim/propbench/gh-pages/index.html)
+[Live lab](https://rayanehakim.github.io/propbench/)
 
 From this web folder, use Python 3.12 and run the following to generate both STEP solids and their display meshes before starting the local server.
 
